@@ -1,0 +1,16 @@
+# Image credits
+Free-licensed photos downloaded from Wikimedia Commons (https://commons.wikimedia.org).
+Each file below lists its author and license — keep this file alongside the assets.
+
+- assets/culture-mussoorie-hills.jpg: "File:Mussoorie-6530427.jpg" — Robertyadav44. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Mussoorie-6530427.jpg
+- assets/culture-kedarnath-temple.jpg: "File:Kedarnath Temple in Uttarakhand, India, by Yogabrata Chakraborty.jpg" — Billjones94. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Kedarnath%20Temple%20in%20Uttarakhand%2C%20India%2C%20by%20Yogabrata%20Chakraborty.jpg
+- assets/culture-badrinath-temple.jpg: "File:Badrinath Temple, Uttarakhand (Photo- Vishwanath Negi).jpg" — Vishwanath Negi. License: CC BY 4.0. Source: https://commons.wikimedia.org/wiki/File:Badrinath%20Temple%2C%20Uttarakhand%20%28Photo-%20Vishwanath%20Negi%29.jpg
+- assets/culture-nainital-lake.jpg: "File:Boat on Nainital Lake.jpg" — Slyronit. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Boat%20on%20Nainital%20Lake.jpg
+- assets/culture-auli-snow.jpg: "File:Auli hill station.jpg" — Mandeep Thander. License: CC BY-SA 2.5. Source: https://commons.wikimedia.org/wiki/File:Auli%20hill%20station.jpg
+- assets/culture-rishikesh-ganga.jpg: "File:Rishikesh, Lakshman Jhula.jpg" — McKay Savage from London, UK. License: CC BY 2.0. Source: https://commons.wikimedia.org/wiki/File:Rishikesh%2C%20Lakshman%20Jhula.jpg
+- assets/culture-haridwar-aarti.jpg: "File:Har Ki Pauri and Clock Tower of Haridwar.jpg" — Whispyhistory. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Har%20Ki%20Pauri%20and%20Clock%20Tower%20of%20Haridwar.jpg
+- assets/culture-corbet-tiger.jpg: "File:Bengal-Tiger Corbett Uttarakhand Dec-2013.jpg" — Soumyajit Nandy. License: CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Bengal-Tiger%20Corbett%20Uttarakhand%20Dec-2013.jpg
+- assets/culture-valley-flowers.jpg: "File:Valley of flowers national park, Uttarakhand, India 03 (edit).jpg" — Original:  Rohit Sharma
+Derivative work:  UnpetitproleX. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Valley%20of%20flowers%20national%20park%2C%20Uttarakhand%2C%20India%2003%20%28edit%29.jpg
+- assets/culture-garhwal-art.jpg: "File:Aipan folk art.jpg" — ADITITIWARI 2231119. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Aipan%20folk%20art.jpg
+- assets/culture-dehradun.jpg: "File:The himalayan city of Dehradun in north India.jpg" — Gonesomewhereepic. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:The%20himalayan%20city%20of%20Dehradun%20in%20north%20India.jpg
